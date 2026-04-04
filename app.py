@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 from PIL import Image, ImageOps
 import numpy as np
+import markdown
 from langchain_community.document_loaders import TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_google_genai import ChatGoogleGenerativeAI
@@ -475,7 +476,7 @@ def load_chatbot():
         combined_text = "\n\n".join([chunk.page_content for chunk in chunks])
 
         llm = ChatGoogleGenerativeAI(
-            model="gemini-2.0-flash",
+            model="gemini-3-flash-preview",
             temperature=0.3,
             google_api_key=os.getenv("GOOGLE_API_KEY")
         )
@@ -499,6 +500,46 @@ def _clean_class_name(raw_name):
         return ""
     cleaned = raw_name.strip()
     return cleaned.split(" ", 1)[1] if " " in cleaned else cleaned
+
+def _response_content_to_text(content):
+    if content is None:
+        return ""
+
+    if isinstance(content, str):
+        return content.strip()
+
+    if isinstance(content, dict):
+        text = content.get("text")
+        return str(text).strip() if text else str(content).strip()
+
+    if isinstance(content, list):
+        parts = []
+        for item in content:
+            if isinstance(item, str):
+                parts.append(item)
+                continue
+
+            if isinstance(item, dict):
+                text = item.get("text")
+                if text:
+                    parts.append(str(text))
+                    continue
+
+            text = getattr(item, "text", None)
+            if text:
+                parts.append(str(text))
+            else:
+                parts.append(str(item))
+
+        return "\n\n".join(part.strip() for part in parts if str(part).strip())
+
+    return str(content).strip()
+
+def _render_markdown_html(content):
+    text = _response_content_to_text(content)
+    if not text:
+        return ""
+    return markdown.markdown(text, extensions=["extra", "sane_lists"])
 
 def predict_rice_disease(image, models_dict):
     """
@@ -529,11 +570,24 @@ def chatbot_response(query, context_info, llm, combined_text):
 
     try:
         messages = [
-            SystemMessage(content="Bạn là trợ lý AI chuyên về nông nghiệp. Trả lời thân thiện, dễ hiểu cho nông dân Việt Nam."),
-            HumanMessage(content=f"Tài liệu:\n{combined_text}\n\nThông tin bệnh cây: {context_info}\n\nCâu hỏi: {query}")
+            SystemMessage(
+                content=(
+                    "Bạn là trợ lý AI chuyên về cây lúa cho nông dân Việt Nam. "
+                    "Hãy trả lời thân thiện, dễ hiểu, ưu tiên ngắn gọn nhưng đủ ý. "
+                    "Khi phù hợp, hãy dùng Markdown đơn giản như tiêu đề ngắn, gạch đầu dòng, in đậm. "
+                    "Chỉ trả về văn bản, không trả về JSON hay danh sách object."
+                )
+            ),
+            HumanMessage(
+                content=(
+                    f"Tài liệu chuyên về cây lúa:\n{combined_text}\n\n"
+                    f"Thông tin bệnh cây: {context_info}\n\n"
+                    f"Câu hỏi: {query}"
+                )
+            )
         ]
         response = llm.invoke(messages)
-        return response.content
+        return _response_content_to_text(response.content)
     except Exception as e:
         return f"❌ Lỗi chatbot: {e}"
 
@@ -560,7 +614,7 @@ def main():
 
         st.markdown("---")
         st.markdown("### 🌟 Thông tin")
-        st.info("🚀 Phiên bản: 2.0\n\n🎯 Tác giả: Nguyễn Quang Minh\n\n💡 Công nghệ: Keras + Streamlit")
+        st.info("🚀 Phiên bản: 2.0\n\n🎯 Tác giả: Cao Danh Hoàng Vũ, Nguyễn Hoàng Hiếu\n\n💡 Công nghệ: Keras + Streamlit")
 
     # Load models
     models_dict = load_model()
@@ -750,7 +804,7 @@ def show_chatbot(llm, combined_text):
                 st.markdown(f"""
                 <div style="display: flex; justify-content: flex-end; margin: 10px 0;">
                     <div class="user-message" style="max-width: 80%; margin-left: auto;">
-                        👤 {message["content"]}
+                        👤 {_render_markdown_html(message["content"])}
                     </div>
                 </div>
                 """, unsafe_allow_html=True)
@@ -758,7 +812,7 @@ def show_chatbot(llm, combined_text):
                 st.markdown(f"""
                 <div style="display: flex; justify-content: flex-start; margin: 10px 0;">
                     <div class="bot-message" style="max-width: 80%; margin-right: auto;">
-                        🤖 {message["content"]}
+                        🤖 {_render_markdown_html(message["content"])}
                     </div>
                 </div>
                 """, unsafe_allow_html=True)

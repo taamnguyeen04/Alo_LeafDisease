@@ -55,14 +55,61 @@ llm = ChatGoogleGenerativeAI(
     google_api_key=os.getenv("GOOGLE_API_KEY")
 )
 
+def _response_content_to_text(content):
+    if content is None:
+        return ""
+
+    if isinstance(content, str):
+        return content.strip()
+
+    if isinstance(content, dict):
+        text = content.get("text")
+        return str(text).strip() if text else str(content).strip()
+
+    if isinstance(content, list):
+        parts = []
+        for item in content:
+            if isinstance(item, str):
+                parts.append(item)
+                continue
+
+            if isinstance(item, dict):
+                text = item.get("text")
+                if text:
+                    parts.append(str(text))
+                    continue
+
+            text = getattr(item, "text", None)
+            if text:
+                parts.append(str(text))
+            else:
+                parts.append(str(item))
+
+        return "\n\n".join(part.strip() for part in parts if str(part).strip())
+
+    return str(content).strip()
+
 
 def chatbot(query, context_info=""):
     messages = [
-        SystemMessage(content="Bạn là trợ lý AI chuyên về nông nghiệp. Trả lời thân thiện, dễ hiểu cho nông dân."),
-        HumanMessage(content=f"Tài liệu:\n{combined_text}\n\nThông tin bệnh cây: {context_info}\n\nCâu hỏi: {query}")
+        SystemMessage(
+            content=(
+                "Bạn là trợ lý AI chuyên về cây lúa cho nông dân Việt Nam. "
+                "Hãy trả lời ngắn gọn, rõ ràng, dễ hiểu. "
+                "Khi phù hợp, hãy trình bày bằng Markdown đơn giản. "
+                "Chỉ trả về văn bản, không trả về JSON hay danh sách object."
+            )
+        ),
+        HumanMessage(
+            content=(
+                f"Tài liệu chuyên về cây lúa:\n{combined_text}\n\n"
+                f"Thông tin bệnh cây: {context_info}\n\n"
+                f"Câu hỏi: {query}"
+            )
+        )
     ]
     response = llm.invoke(messages)
-    return response.content
+    return _response_content_to_text(response.content)
 
 
 # ================== PHẦN 3: DEMO ==================

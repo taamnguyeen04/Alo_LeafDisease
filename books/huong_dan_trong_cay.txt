@@ -1,524 +1,950 @@
-Hướng dẫn trồng một số loại cây
+HƯỚNG DẪN TRỒNG VÀ CHĂM SÓC CÂY LÚA CHI TIẾT
 
-Cây Xoài (Mango)
-1. Điều kiện khí hậu và đất đai
+Mục lục
+1. Tổng quan về cây lúa
+2. Đặc điểm sinh học và nhu cầu ngoại cảnh
+3. Điều kiện khí hậu, đất đai và nguồn nước
+4. Chọn giống lúa phù hợp
+5. Lịch thời vụ theo vùng
+6. Chuẩn bị đất trước khi gieo cấy
+7. Xử lý hạt giống và ủ giống
+8. Kỹ thuật gieo sạ
+9. Kỹ thuật làm mạ và cấy lúa
+10. Chăm sóc lúa theo từng giai đoạn sinh trưởng
+11. Quản lý nước ruộng lúa
+12. Bón phân cho lúa
+13. Quản lý cỏ dại
+14. Phòng trừ sâu hại chính trên lúa
+15. Phòng trừ bệnh hại chính trên lúa
+16. Biểu hiện thiếu và thừa dinh dưỡng
+17. Kỹ thuật canh tác giảm chi phí, tăng hiệu quả
+18. Thu hoạch, phơi sấy và bảo quản
+19. Một số tình huống thực tế thường gặp
+20. Gợi ý quy trình canh tác lúa tham khảo theo từng vụ
 
-Khí hậu:
+1. Tổng quan về cây lúa
 
-Xoài ưa khí hậu nhiệt đới và cận nhiệt đới.
+Lúa là cây lương thực quan trọng hàng đầu ở Việt Nam, gắn liền với an ninh lương thực, thu nhập của nông hộ và xuất khẩu nông sản. Cây lúa có khả năng thích nghi tương đối rộng, có thể canh tác ở vùng đồng bằng, ven biển, trung du và một số khu vực miền núi có nguồn nước chủ động. Tuy nhiên, để đạt năng suất cao, chất lượng gạo tốt, ít sâu bệnh và lợi nhuận ổn định thì việc canh tác lúa cần được quản lý chặt chẽ từ khâu chọn giống, làm đất, gieo cấy, bón phân, tưới tiêu cho tới thu hoạch và bảo quản.
 
-Nhiệt độ thích hợp: 24–27°C.
+Canh tác lúa hiện nay không chỉ hướng tới năng suất mà còn phải chú ý đến các mục tiêu sau:
+- Giảm lượng giống gieo sạ nhưng vẫn bảo đảm mật độ hợp lý.
+- Sử dụng phân bón cân đối, hạn chế lạm dụng đạm.
+- Quản lý nước tiết kiệm và khoa học.
+- Ưu tiên biện pháp phòng là chính, trừ là phụ.
+- Áp dụng quản lý dịch hại tổng hợp IPM.
+- Tối ưu chi phí đầu vào để tăng lợi nhuận thực tế.
+- Bảo vệ độ phì đất và môi trường canh tác lâu dài.
 
-Cây chịu hạn tốt nhưng rất mẫn cảm với sương muối và gió mạnh.
+2. Đặc điểm sinh học và nhu cầu ngoại cảnh
 
-Giai đoạn ra hoa cần trời khô, nắng nhiều, ít mưa để tỷ lệ đậu quả cao.
+Cây lúa thuộc nhóm cây hòa thảo, có chu kỳ sinh trưởng tương đối ngắn so với nhiều cây trồng khác. Tùy giống và mùa vụ, thời gian sinh trưởng có thể dao động từ khoảng 90 ngày đến trên 150 ngày.
+
+Các giai đoạn sinh trưởng chính của cây lúa:
+- Giai đoạn nảy mầm.
+- Giai đoạn mạ hoặc cây con.
+- Giai đoạn bén rễ hồi xanh.
+- Giai đoạn đẻ nhánh.
+- Giai đoạn làm đòng.
+- Giai đoạn trổ bông.
+- Giai đoạn phơi màu, vào chắc.
+- Giai đoạn chín sinh lý và thu hoạch.
+
+Ý nghĩa của từng giai đoạn:
+- Giai đoạn cây con quyết định mật độ quần thể ban đầu.
+- Giai đoạn đẻ nhánh quyết định số chồi hữu hiệu, ảnh hưởng trực tiếp tới số bông trên đơn vị diện tích.
+- Giai đoạn làm đòng và trổ quyết định số hạt trên bông.
+- Giai đoạn vào chắc quyết định tỷ lệ chắc hạt, trọng lượng hạt và chất lượng gạo.
+
+Nhiệt độ thích hợp:
+- Nảy mầm tốt: khoảng 25-35 độ C.
+- Sinh trưởng thân lá: khoảng 25-32 độ C.
+- Trổ bông, thụ phấn: cần thời tiết tương đối thuận lợi, ít mưa kéo dài, không quá lạnh, không quá nóng.
 
 Ánh sáng:
+- Lúa là cây ưa sáng.
+- Thiếu ánh sáng trong thời gian dài làm cây yếu, dễ đổ ngã, giảm quang hợp, tỷ lệ hạt lép cao.
 
-Cần chiếu sáng trực tiếp 6–8 giờ/ngày.
+Ẩm độ:
+- Lúa thích hợp với điều kiện ẩm cao nhưng không phải lúc nào cũng cần ngập sâu.
+- Từng giai đoạn khác nhau sẽ có mức nước phù hợp khác nhau.
+
+3. Điều kiện khí hậu, đất đai và nguồn nước
 
-Cây trồng nơi thiếu nắng sẽ sinh trưởng kém, dễ nhiễm bệnh.
+3.1. Điều kiện khí hậu
+
+Lúa phát triển tốt ở khí hậu nhiệt đới gió mùa, có đủ nhiệt, ánh sáng và nguồn nước chủ động. Tuy nhiên, từng mùa vụ cần lưu ý:
+- Vụ Đông Xuân thường thuận lợi về chất lượng hạt, ít mưa lúc thu hoạch hơn ở nhiều nơi.
+- Vụ Hè Thu và Thu Đông dễ gặp áp lực sâu bệnh cao hơn do thời tiết nóng ẩm, mưa nhiều.
+- Miền Bắc cần chú ý rét cuối vụ hoặc rét đầu vụ trong một số thời điểm.
+- Khu vực ven biển cần quan tâm xâm nhập mặn.
 
-Đất:
+3.2. Yêu cầu về đất
+
+Các loại đất thích hợp:
+- Đất phù sa.
+- Đất thịt nhẹ đến đất thịt trung bình.
+- Đất có tầng canh tác dày.
+- Đất giữ ẩm tốt nhưng vẫn có khả năng thoát nước khi cần.
+
+Độ pH phù hợp:
+- Tốt nhất khoảng 5,5-6,5.
+- Nếu đất quá chua cần bón vôi hoặc chất cải tạo đất phù hợp.
 
-Đất phù sa, đất thịt nhẹ, đất bazan hoặc đất đỏ vàng đều trồng được.
+Những vấn đề đất thường gặp:
+- Đất chua phèn: cần rửa phèn, bón vôi, quản lý nước hợp lý.
+- Đất mặn: cần theo dõi độ mặn, tranh thủ lấy nước ngọt, chọn giống chịu mặn tương đối.
+- Đất bạc màu: cần tăng bón hữu cơ, phân vi sinh, rơm rạ ủ hoai.
+- Đất ngộ độc hữu cơ: thường gặp ở ruộng trũng, rơm rạ phân hủy yếm khí mạnh, dễ gây vàng lá, thối rễ.
 
-Cần tơi xốp, thoát nước tốt, không bị ngập úng.
+3.3. Nguồn nước
 
-Độ pH: 5,5 – 7,5.
+Nguồn nước cần bảo đảm:
+- Chủ động tưới và tiêu.
+- Hạn chế nước ô nhiễm hóa chất hoặc nước phèn, mặn vượt ngưỡng.
+- Có khả năng tháo nước nhanh khi mưa lớn hoặc khi cây bị ngộ độc.
 
-Đất nghèo dinh dưỡng cần bón nhiều phân hữu cơ để cải tạo.
+4. Chọn giống lúa phù hợp
 
-2. Chọn giống
+Chọn giống là một trong những khâu quan trọng nhất. Giống tốt giúp cây sinh trưởng khỏe, đồng đều, chống chịu tốt hơn với điều kiện bất lợi và cho năng suất ổn định.
 
-Giống phổ biến tại Việt Nam: xoài cát Hòa Lộc, xoài tượng da xanh, xoài cát Chu, xoài keo, xoài Thái.
+Tiêu chí chọn giống:
+- Phù hợp với mùa vụ và vùng sinh thái.
+- Có thời gian sinh trưởng thích hợp.
+- Chống chịu khá với sâu bệnh phổ biến tại địa phương.
+- Chịu phèn, chịu mặn, chịu hạn hoặc chống đổ tùy điều kiện ruộng.
+- Chất lượng gạo phù hợp nhu cầu tiêu thụ hoặc liên kết đầu ra.
+- Nguồn giống rõ ràng, tỷ lệ nảy mầm cao, sạch bệnh.
 
-Hình thức nhân giống:
+Phân nhóm giống theo thời gian sinh trưởng:
+- Giống ngắn ngày: thích hợp né rầy, tăng số vụ, giảm rủi ro thời tiết cuối vụ.
+- Giống trung ngày: phổ biến, ổn định, dễ bố trí cơ cấu mùa vụ.
+- Giống dài ngày: chỉ nên bố trí ở nơi phù hợp và có lịch thời vụ rõ.
 
-Chiết, ghép cành: cây sớm ra quả, chất lượng ổn định.
+Lưu ý khi mua giống:
+- Mua ở cơ sở uy tín.
+- Không dùng giống lẫn tạp, hạt lép nhiều, mốc hoặc có mùi lạ.
+- Không nên dùng giống để lại nhiều vụ liên tiếp nếu không được chọn lọc tốt.
+- Ưu tiên giống xác nhận hoặc giống nguyên chủng khi có điều kiện.
 
-Gieo hạt: chậm ra quả (5–6 năm), phẩm chất không đồng đều.
+5. Lịch thời vụ theo vùng
 
-Nên chọn cây giống cao 50–80cm, lá xanh dày, rễ khỏe, không sâu bệnh.
+Thời vụ cụ thể cần theo khuyến cáo địa phương hằng năm, nhưng có thể tham khảo nguyên tắc chung như sau:
 
-3. Kỹ thuật trồng và chăm sóc
+Miền Bắc:
+- Vụ Xuân: gieo mạ và cấy tùy trà sớm, trung, muộn; chú ý rét đầu vụ.
+- Vụ Mùa: xuống giống theo lịch tránh bão cuối vụ, tránh rét sớm khi lúa trổ.
 
-Thời vụ:
+Miền Trung:
+- Cần bám sát lịch mưa lũ.
+- Tránh để lúa trổ hoặc chín đúng cao điểm mưa bão.
 
-Miền Bắc: trồng vào mùa xuân (tháng 2–4) hoặc mùa thu (tháng 8–10).
+Miền Nam:
+- Vụ Đông Xuân: thường cho năng suất và chất lượng khá.
+- Vụ Hè Thu: dễ gặp áp lực sâu bệnh, nóng ẩm, mưa nhiều.
+- Vụ Thu Đông: cần quản lý nước, rầy nâu và bệnh hại chặt chẽ.
 
-Miền Nam: trồng quanh năm, tốt nhất đầu mùa mưa.
+Nguyên tắc chọn thời vụ:
+- Né rầy.
+- Né hạn, né mặn, né lũ.
+- Bảo đảm lúa trổ trong điều kiện thời tiết tương đối thuận.
+- Đồng loạt xuống giống trong khu vực để giảm áp lực sâu bệnh.
 
-Chuẩn bị hố trồng:
+6. Chuẩn bị đất trước khi gieo cấy
+
+6.1. Yêu cầu chung
 
-Kích thước: 80 x 80 x 80cm.
+Đất cần được làm kỹ, bằng phẳng, sạch cỏ và có bờ bao chắc. Mặt ruộng bằng giúp:
+- Hạt nảy mầm đồng đều.
+- Tiết kiệm nước.
+- Bón phân hiệu quả hơn.
+- Dễ quản lý cỏ dại và sâu bệnh.
+- Thu hoạch thuận lợi hơn.
 
-Bón lót: 20–30kg phân chuồng hoai + 1kg vôi bột + 0,5kg lân nung chảy.
+6.2. Các bước làm đất
 
-Lấp đất trước khi trồng 15 ngày để phân hoai và diệt mầm bệnh.
+Đối với ruộng cấy hoặc sạ nước:
+- Cày lật đất để vùi gốc rạ, cỏ dại và tàn dư vụ trước.
+- Phơi đất nếu điều kiện cho phép để cắt mầm bệnh và giảm khí độc.
+- Bừa trục kỹ để làm nhỏ đất.
+- San phẳng mặt ruộng.
+- Sửa bờ bao, cống lấy và thoát nước.
+
+Đối với ruộng có nhiều rơm rạ:
+- Không vùi rơm rạ quá dày ngay trước khi gieo.
+- Có thể ủ phân hủy rơm rạ bằng chế phẩm sinh học.
+- Nếu ruộng có nguy cơ ngộ độc hữu cơ, nên làm đất sớm hơn và tháo nước rửa nhiều lần.
 
-Mật độ trồng:
+6.3. Bón vôi và cải tạo đất
+
+Bón vôi có thể hữu ích trong các trường hợp:
+- Đất chua.
+- Đất phèn.
+- Ruộng có tiền sử vàng lá do ngộ độc.
+- Ruộng canh tác liên tục nhiều vụ bị chai đất.
 
-Thâm canh: 8 x 8m hoặc 10 x 10m.
+Nguyên tắc:
+- Bón vôi trước gieo cấy một thời gian phù hợp.
+- Không trộn trực tiếp vôi với nhiều loại phân hóa học trong cùng lúc nếu không có hướng dẫn cụ thể.
 
-Xen canh với cây ngắn ngày: 6 x 6m.
+7. Xử lý hạt giống và ủ giống
 
-Chăm sóc giai đoạn đầu (1–3 năm):
+7.1. Chọn và làm sạch hạt giống
 
-Tưới 2–3 lần/tuần trong mùa khô.
+Trước khi ngâm ủ:
+- Sàng bỏ hạt lép, hạt lửng, tạp chất.
+- Loại bỏ hạt bị mốc, sâu mọt, hư hỏng.
 
-Làm cỏ, vun gốc định kỳ.
+Có thể dùng nước muối để tuyển hạt chắc:
+- Khuấy đều dung dịch theo hướng dẫn thực tế.
+- Vớt bỏ hạt nổi.
+- Rửa lại hạt chắc bằng nước sạch trước khi ngâm.
+
+7.2. Xử lý hạt giống
 
-Bón phân NPK cân đối, kết hợp hữu cơ.
+Mục tiêu:
+- Diệt mầm bệnh bám ngoài vỏ hạt.
+- Giảm nguy cơ bệnh ngay từ giai đoạn mạ và cây con.
+- Tăng tỷ lệ nảy mầm đồng đều.
 
-Chăm sóc giai đoạn kinh doanh (sau 4–5 năm):
+Các hướng xử lý thường dùng:
+- Ngâm nước sạch đủ thời gian phù hợp với giống và thời tiết.
+- Xử lý bằng chế phẩm hoặc thuốc xử lý hạt theo đúng hướng dẫn sử dụng.
+- Ủ trong điều kiện thoáng, đủ ẩm, không quá nóng.
+
+7.3. Yêu cầu khi ủ giống
+
+Hạt sau ủ đạt yêu cầu khi:
+- Mầm nhú đều.
+- Rễ mầm vừa phải, không quá dài.
+- Hạt không có mùi chua, mùi thối.
+- Không bị mốc trắng hoặc đen.
 
-Cắt tỉa cành sau mỗi vụ thu hoạch: loại bỏ cành sâu bệnh, cành vượt.
+Lưu ý:
+- Trời lạnh cần giữ ấm khi ủ.
+- Trời nóng cần theo dõi sát để tránh thối mầm.
+- Không ủ quá lâu làm mầm quá dài, dễ gãy khi gieo.
 
-Tạo tán hình chén để ánh sáng lọt đều.
+8. Kỹ thuật gieo sạ
 
-Lịch bón phân (cho cây trưởng thành):
+8.1. Nguyên tắc chung
+
+Gieo sạ cần đạt 3 mục tiêu:
+- Mật độ hợp lý.
+- Phân bố cây đều trên mặt ruộng.
+- Hạn chế đổ ngã, sâu bệnh và lãng phí giống.
 
-Đợt 1 (sau thu hoạch): bón nhiều phân hữu cơ + lân.
+Gieo quá dày thường gây:
+- Cây cạnh tranh ánh sáng và dinh dưỡng.
+- Tăng ẩm độ trong tán lá.
+- Tăng nguy cơ đạo ôn, khô vằn, rầy nâu.
+- Giảm hiệu quả sử dụng phân bón.
 
-Đợt 2 (trước ra hoa 1 tháng): bón NPK giàu lân và kali.
+8.2. Các hình thức gieo sạ
 
-Đợt 3 (sau đậu trái): bón NPK cân đối để nuôi quả.
+Sạ lan:
+- Dễ thực hiện.
+- Nhanh.
+- Nhưng khó đều, thường tốn giống hơn.
 
-Đợt 4 (trước thu hoạch 1 tháng): bổ sung kali, hạn chế đạm để quả ngọt, chắc.
+Sạ hàng:
+- Mật độ đều hơn.
+- Dễ chăm sóc, bón phân, làm cỏ.
+- Cây thông thoáng hơn, giảm sâu bệnh.
 
-4. Phòng trừ sâu bệnh
+Sạ cụm:
+- Tiết kiệm giống.
+- Tạo không gian cho đẻ nhánh hữu hiệu.
+- Phù hợp hơn khi có dụng cụ hoặc cơ giới thích hợp.
 
-Sâu hại:
+8.3. Lượng giống
 
-Sâu đục quả: làm quả rụng non. → Bao quả bằng túi giấy, dùng bẫy pheromone.
+Lượng giống phụ thuộc:
+- Giống thuần hay giống lai.
+- Sạ lan hay sạ hàng.
+- Mùa vụ.
+- Độ phì đất.
+- Tỷ lệ nảy mầm của giống.
 
-Sâu đục cành: gây khô cành, giảm năng suất. → Cắt cành bị hại, phun thuốc đặc trị.
+Nguyên tắc:
+- Không nên gieo quá dày.
+- Ruộng gieo thưa hợp lý thường đẻ nhánh tốt, ít sâu bệnh hơn ruộng sạ dày.
 
-Rệp sáp: hút nhựa, lây truyền bệnh. → Dùng dầu khoáng, thiên địch (bọ rùa).
+8.4. Sau gieo sạ
 
-Bệnh hại:
+Sau khi sạ cần:
+- Giữ ẩm mặt ruộng phù hợp để hạt nảy mầm tốt.
+- Không để nước ngập sâu khi hạt mới nảy mầm.
+- Theo dõi ốc bươu vàng, chim, chuột và côn trùng cắn phá cây con.
 
-Bệnh thán thư: đốm đen trên quả và lá. → Phun thuốc gốc đồng, cắt bỏ lá bệnh.
+9. Kỹ thuật làm mạ và cấy lúa
 
-Bệnh phấn trắng: mốc trắng trên hoa và lá non. → Phun lưu huỳnh hoặc thuốc sinh học.
+9.1. Trường hợp áp dụng
 
-Xì mủ thân: gây chảy nhựa, nứt vỏ. → Quét thuốc trừ nấm gốc đồng quanh gốc.
+Cấy lúa phù hợp ở những nơi:
+- Có tập quán canh tác cấy.
+- Cần tiết kiệm giống.
+- Cần chủ động mật độ cây.
+- Có điều kiện lao động hoặc cơ giới cấy.
 
-5. Ra hoa và xử lý ra hoa nghịch vụ
+9.2. Làm mạ
 
-Xoài thường ra hoa vào mùa khô (tháng 12–3).
+Yêu cầu nền mạ:
+- Đất tơi nhỏ.
+- Cao ráo hoặc dễ thoát nước.
+- Gần nguồn nước sạch.
+- Thuận lợi chăm sóc và vận chuyển.
 
-Có thể xử lý ra hoa nghịch vụ để điều chỉnh thời gian thu hoạch:
+Chăm sóc mạ:
+- Giữ ẩm vừa phải.
+- Không để úng lâu.
+- Che chắn khi rét đậm hoặc mưa lớn nếu cần.
+- Theo dõi bệnh nghẹt rễ, lở cổ rễ, vàng lá.
 
-Xiết nước (ngưng tưới 1–2 tháng).
+9.3. Cấy lúa
 
-Phun kali nitrate (KNO₃) 1–2% để kích thích ra hoa.
+Nguyên tắc cấy:
+- Cấy mạ đúng tuổi.
+- Cấy nông tay, không dúi quá sâu.
+- Cấy thưa vừa phải để cây đẻ nhánh tốt.
+- Cấy đồng đều, theo hàng nếu có thể.
 
-Cần chọn cây khỏe, trên 5 năm tuổi.
+Lợi ích của cấy đúng kỹ thuật:
+- Cây hồi xanh nhanh.
+- Rễ phát triển khỏe.
+- Đẻ nhánh sớm và tập trung.
+- Dễ chăm sóc và quản lý cỏ dại.
 
-6. Thu hoạch và bảo quản
+10. Chăm sóc lúa theo từng giai đoạn sinh trưởng
 
-Thời gian cho quả:
+10.1. Giai đoạn nảy mầm đến 7 ngày sau sạ hoặc sau cấy
 
-Sau 3–5 năm (cây ghép, chiết).
+Mục tiêu:
+- Bảo đảm cây đứng khỏe, rễ phát triển tốt.
+- Hạn chế thất thoát mật độ ban đầu.
 
-Sau 6–8 năm (cây gieo hạt).
+Việc cần làm:
+- Giữ ẩm thích hợp.
+- Theo dõi ốc bươu vàng, chuột, kiến và côn trùng cắn phá.
+- Quan sát màu lá và độ đồng đều.
+- Không bón thừa đạm quá sớm.
 
-Dấu hiệu quả chín:
+10.2. Giai đoạn đẻ nhánh
 
-Da quả chuyển vàng nhạt hoặc xanh sáng.
+Đây là giai đoạn cực kỳ quan trọng quyết định số bông hữu hiệu.
 
-Cuống quả teo nhỏ, nhựa chảy ít.
+Việc cần làm:
+- Bón thúc đúng thời điểm.
+- Quản lý nước nông.
+- Làm cỏ hoặc kiểm soát cỏ sớm.
+- Theo dõi rầy, sâu cuốn lá, bệnh đạo ôn lá.
 
-Quả có mùi thơm đặc trưng.
+Mục tiêu:
+- Đẻ nhánh tập trung.
+- Hạn chế nhánh vô hiệu.
+- Tạo quần thể khỏe, thông thoáng.
 
-Kỹ thuật thu hoạch:
+10.3. Giai đoạn đứng cái làm đòng
 
-Dùng kéo cắt cả cuống, tránh dập quả.
+Đây là giai đoạn quyết định số hạt trên bông.
 
-Thu vào sáng sớm, trời mát.
+Việc cần làm:
+- Bón phân đón đòng cân đối.
+- Tuyệt đối tránh để ruộng thiếu nước kéo dài.
+- Theo dõi sâu đục thân, bệnh đạo ôn cổ lá, bệnh cháy bìa lá.
+- Giữ bộ lá đòng khỏe.
 
-Xếp quả vào sọt có lót rơm rạ hoặc giấy mềm.
+10.4. Giai đoạn trổ bông
 
-Bảo quản:
+Đây là giai đoạn rất mẫn cảm.
 
-Bảo quản ở nhiệt độ 13–15°C, độ ẩm 85–90%.
+Cần chú ý:
+- Không để ruộng khô hạn.
+- Không bón đạm muộn gây xanh tốt quá mức.
+- Theo dõi bệnh đạo ôn cổ bông, lem lép hạt, sâu cuốn lá, rầy.
+- Tránh phun thuốc không cần thiết vào lúc lúa đang trổ rộ nếu không có chỉ định phù hợp.
 
-Có thể xử lý nhiệt (ngâm nước nóng 50°C trong 5 phút) để diệt nấm bệnh.
+10.5. Giai đoạn ngậm sữa đến chín
 
-Bọc quả trong túi PE có đục lỗ để kéo dài thời gian tươi.
+Mục tiêu:
+- Tăng tỷ lệ chắc hạt.
+- Hạn chế lép lửng.
+- Giữ cây đứng vững đến thu hoạch.
 
-------------------------------------------------------------------------
+Việc cần làm:
+- Quản lý nước hợp lý.
+- Theo dõi bệnh lem lép hạt, rầy nâu cuối vụ, chuột, chim.
+- Không bón phân muộn làm kéo dài sinh trưởng và dễ đổ ngã.
 
-Cây Ớt chuông (Bell Pepper)
-1. Điều kiện khí hậu và đất đai
+11. Quản lý nước ruộng lúa
 
-Khí hậu:
+11.1. Vai trò của nước
 
-Ưa khí hậu mát, nhiệt độ thích hợp 18–25°C.
+Nước ảnh hưởng trực tiếp đến:
+- Nảy mầm.
+- Hô hấp rễ.
+- Hấp thu dinh dưỡng.
+- Hoạt động vi sinh vật đất.
+- Mức độ phát sinh một số loại cỏ dại và sâu bệnh.
 
-Nhiệt độ trên 30°C sẽ làm hoa khó thụ phấn, quả dị dạng hoặc rụng non.
+11.2. Nguyên tắc quản lý nước
 
-Cần ánh sáng 6–8 giờ/ngày, tránh nơi bóng râm.
+- Không giữ ngập sâu liên tục một cách máy móc trong toàn bộ vụ.
+- Từng giai đoạn cần mức nước khác nhau.
+- Ruộng phải có khả năng tháo nước khi cần.
 
-Đất:
+11.3. Gợi ý quản lý nước theo giai đoạn
 
-Thích hợp trên đất thịt nhẹ, đất phù sa, giàu mùn, thoát nước tốt.
+Sau gieo sạ:
+- Giữ ẩm hoặc mực nước rất nông, tránh làm hạt nổi hoặc cây con bị ngập.
 
-Độ pH: 6,0–6,8.
+Giai đoạn đẻ nhánh:
+- Duy trì nước nông.
+- Có thể áp dụng tưới ngập khô xen kẽ ở nơi phù hợp để kích thích rễ khỏe và tiết kiệm nước.
 
-Đất phải được cày bừa kỹ, phơi ải 10–15 ngày để diệt mầm bệnh.
+Giai đoạn làm đòng đến trổ:
+- Không để thiếu nước.
+- Đây là giai đoạn cần nước ổn định hơn.
 
-Luống cao 20–25cm để tránh ngập úng.
+Giai đoạn chín:
+- Có thể rút nước trước thu hoạch một thời gian phù hợp để mặt ruộng khô, thuận tiện thu hoạch.
 
-2. Chọn giống
+11.4. Dấu hiệu quản lý nước chưa phù hợp
 
-Các giống phổ biến: California Wonder, Yolo Wonder, Bell Star, F1 Hybrid (giống lai F1 cho năng suất cao, quả đồng đều).
+Thiếu nước:
+- Lá cuốn.
+- Cây chậm phát triển.
+- Đẻ nhánh kém.
+- Hạt lép tăng nếu thiếu vào giai đoạn trổ.
 
-Tiêu chuẩn giống: hạt chắc, sáng màu, không lép, không nấm bệnh.
+Thừa nước hoặc úng:
+- Rễ yếu.
+- Lá vàng.
+- Đất có mùi hôi.
+- Dễ ngộ độc hữu cơ và phát sinh sâu bệnh.
 
-Có thể mua cây giống đã được ươm sẵn từ vườn ươm uy tín.
+12. Bón phân cho lúa
 
-3. Gieo hạt và chăm sóc cây con
+12.1. Nguyên tắc bón phân
 
-Ươm hạt:
+Bón phân cho lúa phải dựa trên:
+- Loại đất.
+- Giống.
+- Mùa vụ.
+- Năng suất mục tiêu.
+- Tình trạng sinh trưởng thực tế của ruộng.
 
-Ngâm hạt trong nước ấm (2 sôi + 3 lạnh, khoảng 50°C) trong 2–3 giờ.
+Nguyên tắc quan trọng:
+- Bón cân đối N, P, K.
+- Tăng cường hữu cơ, trung vi lượng khi đất thiếu.
+- Không lạm dụng đạm.
+- Chia làm nhiều lần bón đúng thời điểm.
 
-Ủ hạt trong khăn ẩm 1–2 ngày cho nứt nanh.
+12.2. Vai trò từng nhóm dinh dưỡng
 
-Gieo vào khay bầu (đất + phân hữu cơ + tro trấu).
+Đạm:
+- Giúp phát triển thân lá, đẻ nhánh.
+- Thừa đạm làm lúa xanh rậm, mềm cây, dễ đổ và dễ bệnh.
 
-Cây con:
+Lân:
+- Giúp phát triển rễ, đẻ nhánh sớm, cây cứng cáp hơn.
+- Quan trọng ở giai đoạn đầu.
 
-Sau 25–30 ngày, khi có 5–6 lá thật, cao 10–15cm, có thể đem trồng.
+Kali:
+- Tăng cứng cây.
+- Tăng chống chịu sâu bệnh và điều kiện bất lợi.
+- Hỗ trợ chắc hạt, nâng chất lượng hạt.
 
-Chọn cây khỏe, lá xanh, không sâu bệnh.
+Silic:
+- Giúp lá đứng, cây cứng, tăng khả năng chống đổ và chống một số bệnh hại.
 
-4. Kỹ thuật trồng và chăm sóc
+Canxi, magie, lưu huỳnh và vi lượng:
+- Cần với lượng nhỏ nhưng rất quan trọng trong nhiều loại đất nghèo dinh dưỡng hoặc đất canh tác lâu năm.
 
-Mật độ: 60 x 50cm hoặc 70 x 40cm, mật độ trung bình 25.000–30.000 cây/ha.
+12.3. Các lần bón cơ bản
 
-Tưới nước:
+Bón lót:
+- Thực hiện trước hoặc khi gieo cấy.
+- Ưu tiên lân, một phần đạm, một phần kali và phân hữu cơ nếu có.
 
-Giai đoạn cây con: tưới nhẹ, giữ ẩm hàng ngày.
+Bón thúc đẻ nhánh:
+- Giúp cây phát triển mạnh, đẻ nhánh hữu hiệu.
+- Không bón quá muộn làm kéo dài đẻ nhánh vô hiệu.
 
-Khi ra hoa – đậu quả: cần nhiều nước, nhưng không để ngập úng.
+Bón đón đòng:
+- Rất quan trọng để nuôi đòng và tăng số hạt chắc.
+- Cần cân đối đạm và kali, tùy tình trạng ruộng.
 
-Thời kỳ quả gần chín: giảm tưới để quả chắc và ngọt hơn.
+12.4. Một số lưu ý quan trọng
 
-Bón phân (tính cho 1.000m²):
+- Không bón khi ruộng quá khô hoặc ngập quá sâu.
+- Không bón trước mưa lớn nếu có thể tránh.
+- Ruộng xanh tốt bất thường thì giảm hoặc giãn lượng đạm.
+- Ruộng xấu, vàng nhạt cần xác định nguyên nhân trước khi bón thêm.
+- Không thấy vàng lá là bón đạm ngay, vì có thể là ngộ độc hữu cơ, nghẹt rễ, thiếu vi lượng hoặc sâu bệnh.
 
-Bón lót: 20–25kg phân chuồng hoai + 5kg vôi bột + 2kg lân.
+12.5. Vai trò của phân hữu cơ
 
-Bón thúc:
+Phân hữu cơ giúp:
+- Cải tạo đất.
+- Tăng độ tơi xốp.
+- Tăng giữ ẩm và giữ phân.
+- Kích thích hệ vi sinh vật có lợi.
+- Giảm chai cứng đất sau nhiều vụ lúa liên tục.
 
-Lần 1 (sau trồng 10–15 ngày): 1kg urê + 1kg KCl.
+Có thể sử dụng:
+- Phân chuồng hoai mục.
+- Phân compost.
+- Phân hữu cơ vi sinh.
+- Rơm rạ ủ hoai đúng kỹ thuật.
 
-Lần 2 (sau trồng 25–30 ngày, trước ra hoa): 1,5kg urê + 2kg KCl.
+13. Quản lý cỏ dại
 
-Lần 3 (sau đậu quả): 1,5kg NPK (16-16-8) + 2kg KCl.
+13.1. Tác hại của cỏ dại
 
-Làm giàn:
+Cỏ dại cạnh tranh trực tiếp với lúa về:
+- Ánh sáng.
+- Nước.
+- Dinh dưỡng.
+- Không gian sinh trưởng.
 
-Khi cây cao 25–30cm thì cắm cọc hoặc làm giàn chữ A để cây không đổ ngã.
+Ngoài ra cỏ dại còn:
+- Là nơi trú ngụ của sâu bệnh.
+- Làm ruộng không thông thoáng.
+- Gây khó khăn cho thu hoạch.
 
-Tỉa nhánh:
+13.2. Nguyên tắc quản lý cỏ
 
-Tỉa bỏ chồi nách dưới cành chính đầu tiên.
+- Làm đất kỹ và mặt ruộng bằng.
+- Gieo sạ đúng mật độ.
+- Quản lý nước hợp lý.
+- Phát hiện cỏ sớm.
+- Kết hợp biện pháp thủ công, cơ giới và hóa học khi cần.
 
-Giữ lại 3–4 cành chính khỏe mạnh để tập trung nuôi quả.
+13.3. Các nhóm cỏ thường gặp
 
-5. Sâu bệnh hại
+- Cỏ lá hẹp.
+- Cỏ lá rộng.
+- Cỏ lác.
 
-Sâu hại:
+Muốn phòng trừ hiệu quả cần nhận biết đúng nhóm cỏ, đúng thời điểm cỏ còn nhỏ.
 
-Rệp, bọ trĩ: gây xoăn lá, biến dạng hoa. → Dùng dầu khoáng, thuốc sinh học, bẫy vàng dính.
+14. Phòng trừ sâu hại chính trên lúa
 
-Sâu xanh, sâu khoang: ăn lá và hoa. → Bắt bằng tay, dùng chế phẩm sinh học Bacillus thuringiensis (BT).
+Nguyên tắc chung:
+- Thăm đồng thường xuyên.
+- Phát hiện sớm.
+- Chỉ xử lý khi cần thiết.
+- Ưu tiên biện pháp canh tác và sinh học.
+- Dùng thuốc đúng đối tượng, đúng thời điểm, đúng liều lượng nếu buộc phải sử dụng.
 
-Bệnh hại:
+14.1. Rầy nâu
 
-Héo xanh vi khuẩn: cây héo đột ngột, gốc có mủ nhầy. → Luân canh, xử lý đất bằng vôi, dùng giống kháng.
+Triệu chứng và tác hại:
+- Chích hút nhựa cây.
+- Mật số cao có thể gây cháy rầy.
+- Là môi giới truyền một số bệnh virus nguy hiểm.
 
-Sương mai: lá có đốm vàng, mặt dưới có mốc trắng. → Phun thuốc gốc đồng, giữ vườn thông thoáng.
+Điều kiện phát sinh mạnh:
+- Sạ dày.
+- Bón thừa đạm.
+- Ruộng gieo không đồng loạt.
+- Thời tiết nóng ẩm.
 
-Thán thư: vết đen trên quả, làm quả thối. → Bao quả, phun thuốc nấm sinh học.
+Biện pháp quản lý:
+- Gieo sạ né rầy.
+- Không sạ quá dày.
+- Bón phân cân đối, giảm đạm.
+- Bảo vệ thiên địch.
+- Thăm đồng định kỳ, nhất là giai đoạn sau đẻ nhánh đến cuối vụ.
 
-Virus xoăn lá: lá xoăn, cây còi cọc. → Tiêu hủy cây bệnh, phòng rầy môi giới.
+14.2. Sâu cuốn lá
 
-6. Thu hoạch và bảo quản
+Biểu hiện:
+- Lá bị cuốn lại.
+- Sâu non ăn phần thịt lá làm giảm quang hợp.
 
-Thời gian thu hoạch:
+Biện pháp:
+- Không bón đạm quá mức.
+- Bảo vệ thiên địch.
+- Theo dõi mật số sâu non tuổi nhỏ để xử lý đúng thời điểm nếu cần.
 
-Sau 70–80 ngày trồng có thể thu quả đầu tiên.
+14.3. Sâu đục thân
 
-Mỗi đợt cách nhau 5–7 ngày, kéo dài 1–2 tháng.
+Biểu hiện:
+- Giai đoạn đẻ nhánh có thể gây dảnh héo.
+- Giai đoạn làm đòng trổ có thể gây bông bạc.
 
-Kỹ thuật thu hái:
+Biện pháp:
+- Vệ sinh đồng ruộng.
+- Gieo cấy đồng loạt.
+- Không để ruộng xanh tốt kéo dài bất thường.
+- Theo dõi bướm, ổ trứng, sâu non ở giai đoạn mẫn cảm.
 
-Hái bằng tay, tránh làm gãy cành.
+14.4. Chuột
 
-Có thể thu ở giai đoạn quả xanh bóng (để vận chuyển xa) hoặc quả chín đỏ (tiêu thụ ngay).
+Tác hại:
+- Cắn phá từ lúc gieo sạ đến khi lúa chín.
+- Gây thất thoát nghiêm trọng nếu mật độ cao.
 
-Bảo quản:
+Biện pháp:
+- Diệt chuột đồng loạt theo cộng đồng.
+- Làm sạch bờ bụi.
+- Dùng bẫy, đào hang, hun khói hoặc biện pháp phù hợp tại địa phương.
+- Bảo vệ thiên địch tự nhiên như cú mèo, rắn có ích.
 
-Nhiệt độ 7–10°C, độ ẩm 90–95% có thể giữ ớt 2–3 tuần.
+14.5. Ốc bươu vàng
 
-Quả dễ hỏng do cơ học (dập, xước), nên xếp nhẹ nhàng trong khay, thùng xốp có lót giấy.
+Tác hại:
+- Cắn cây lúa non sau sạ hoặc sau cấy.
 
-------------------------------------------------------------------------
+Biện pháp:
+- Thu gom ổ trứng.
+- Bắt thủ công.
+- Điều tiết nước hợp lý.
+- Đặt lưới chắn ở cống lấy nước nếu cần.
 
-Cây Khoai tây (Potato)
-1. Điều kiện khí hậu và đất đai
+15. Phòng trừ bệnh hại chính trên lúa
 
-Khí hậu:
+Nguyên tắc chung:
+- Chọn giống phù hợp.
+- Xuống giống đúng lịch.
+- Bón phân cân đối.
+- Giữ ruộng thông thoáng.
+- Thăm đồng thường xuyên.
+- Không phun thuốc tràn lan.
 
-Cây ưa khí hậu mát, nhiệt độ thích hợp nhất 15–20°C.
+15.1. Bệnh đạo ôn
 
-Nhiệt độ > 25°C làm củ khó hình thành hoặc nhỏ, nhiệt độ < 10°C cây chậm phát triển.
+Đây là một trong những bệnh nguy hiểm nhất trên cây lúa.
 
-Thích hợp gieo trồng vụ đông xuân ở miền Bắc (tháng 10–12), vùng cao nguyên mát quanh năm có thể trồng nhiều vụ.
+Biểu hiện trên lá:
+- Vết bệnh hình thoi.
+- Giữa vết bệnh màu xám, viền nâu.
+- Nặng có thể làm cháy lá hàng loạt.
 
-Đất:
+Biểu hiện trên cổ lá, cổ bông:
+- Làm nghẽn vận chuyển dinh dưỡng.
+- Bông lép, bạc trắng hoặc gãy cổ bông.
 
-Đất tơi xốp, giàu hữu cơ, thoát nước tốt.
+Điều kiện thuận lợi:
+- Trời âm u, ẩm cao.
+- Sương mù, mưa nhiều.
+- Bón thừa đạm.
+- Sạ dày.
 
-Đất cát pha hoặc đất thịt nhẹ là thích hợp nhất.
+Biện pháp quản lý:
+- Chọn giống ít nhiễm hơn nếu địa phương có khuyến cáo.
+- Không bón thừa đạm, nhất là giai đoạn mẫn cảm.
+- Giữ ruộng thông thoáng.
+- Theo dõi sát từ giai đoạn đẻ nhánh đến trổ.
+- Xử lý sớm khi bệnh chớm xuất hiện theo nguyên tắc đúng thuốc, đúng thời điểm.
 
-pH thích hợp: 5,0–6,5.
+15.2. Bệnh khô vằn
 
-Tránh đất bị ngập úng vì củ dễ bị thối.
+Biểu hiện:
+- Vết bệnh trên bẹ lá, sau lan lên lá.
+- Vết có dạng loang lổ, sau đó tạo mảng lớn.
+- Bệnh phát triển mạnh khi ruộng rậm rạp, ẩm cao.
 
-2. Giống và xử lý giống
+Biện pháp:
+- Sạ thưa hợp lý.
+- Giảm thừa đạm.
+- Quản lý mực nước và tán lá thông thoáng.
 
-Giống phổ biến: KT1, Marabel, Atlantic, Diamant, Solara…
+15.3. Bệnh bạc lá hoặc cháy bìa lá
 
-Yêu cầu giống:
+Biểu hiện:
+- Mép lá vàng rồi cháy khô.
+- Có thể lan nhanh sau mưa gió, giông, bón thừa đạm hoặc ruộng bị xây xát cơ giới.
 
-Củ giống có trọng lượng 30–60g, đã nảy mầm ngắn (0,5–1cm).
+Biện pháp:
+- Bón kali và dinh dưỡng cân đối.
+- Hạn chế làm tổn thương cây.
+- Quản lý nước tốt sau mưa bão.
 
-Mầm to, chắc, không bị thối hoặc nấm bệnh.
+15.4. Bệnh lem lép hạt
 
-Xử lý giống:
+Biểu hiện:
+- Hạt bị đổi màu, lép, lửng, kém chất lượng.
+- Thường xuất hiện mạnh khi lúa trổ gặp mưa ẩm kéo dài.
 
-Trước khi trồng 7–10 ngày, đem củ ra nơi sáng, thoáng mát để mầm xanh và cứng.
+Biện pháp:
+- Chăm sóc cân đối từ đầu vụ.
+- Giữ ruộng sạch bệnh.
+- Theo dõi kỹ giai đoạn trổ bông.
 
-Củ to có thể cắt thành miếng, mỗi miếng có 1–2 mầm và bôi tro bếp hoặc vôi vào vết cắt để chống thối.
+15.5. Bệnh vàng lùn, lùn xoắn lá và bệnh virus khác
 
-3. Chuẩn bị đất và trồng
+Dấu hiệu:
+- Cây lùn.
+- Lá vàng bất thường.
+- Đẻ nhánh nhiều nhưng yếu.
+- Mép lá xoắn hoặc lá biến dạng.
 
-Làm đất:
+Nguồn lây:
+- Chủ yếu liên quan đến côn trùng môi giới như rầy.
 
-Cày bừa kỹ, nhặt sạch cỏ.
+Biện pháp:
+- Xuống giống đồng loạt, né rầy.
+- Quản lý rầy từ sớm.
+- Nhổ bỏ cây bệnh nặng nếu cần.
+- Không lấy giống ở ruộng đã nhiễm bệnh nặng.
 
-Lên luống cao 25–30cm, rộng 70–80cm, rãnh sâu 20–25cm để thoát nước.
+16. Biểu hiện thiếu và thừa dinh dưỡng
 
-Mật độ trồng:
+16.1. Thiếu đạm
 
-Hàng cách hàng 60cm, cây cách cây 25–30cm.
+Biểu hiện:
+- Lá nhạt màu.
+- Cây thấp.
+- Đẻ nhánh kém.
+- Sinh trưởng chậm.
 
-Mật độ 3,5–4 vạn bụi/ha.
+16.2. Thừa đạm
 
-Cách trồng:
+Biểu hiện:
+- Lá xanh đậm.
+- Cây mềm, vươn dài.
+- Dễ đổ ngã.
+- Dễ bị đạo ôn, rầy nâu, sâu cuốn lá.
 
-Đặt củ giống hoặc miếng giống xuống hốc, mầm hướng lên.
+16.3. Thiếu lân
 
-Lấp đất mỏng 3–5cm, sau đó vun dần khi cây lớn.
+Biểu hiện:
+- Rễ phát triển kém.
+- Cây con chậm lớn.
+- Đẻ nhánh muộn.
 
-4. Chăm sóc và bón phân
+16.4. Thiếu kali
 
-Tưới nước:
+Biểu hiện:
+- Mép lá vàng cháy.
+- Cây yếu, dễ đổ.
+- Hạt chắc kém.
+- Tăng mẫn cảm với sâu bệnh.
 
-Giai đoạn nảy mầm: giữ ẩm liên tục.
+16.5. Thiếu silic và trung vi lượng
 
-Giai đoạn phát triển thân lá: cần nhiều nước, tưới đều.
+Biểu hiện có thể gồm:
+- Lá mềm, dễ rũ.
+- Cây kém cứng cáp.
+- Sinh trưởng không đồng đều.
 
-Giai đoạn củ hình thành: cung cấp ẩm 70–80%.
+Lưu ý:
+- Cần phân biệt triệu chứng dinh dưỡng với bệnh hại hoặc ngộ độc đất.
+- Không nên tự ý tăng mạnh một loại phân khi chưa xác định đúng nguyên nhân.
 
-Gần thu hoạch: giảm tưới để vỏ củ chắc, dễ bảo quản.
+17. Kỹ thuật canh tác giảm chi phí, tăng hiệu quả
 
-Bón phân (tính cho 1 sào Bắc Bộ ≈ 360m²):
+17.1. Gieo sạ thưa hợp lý
 
-Bón lót: 500kg phân chuồng hoai + 10kg lân + 2kg kali.
+Lợi ích:
+- Giảm tiền giống.
+- Ít sâu bệnh hơn.
+- Cây khỏe, đẻ nhánh hữu hiệu.
+- Giảm đổ ngã.
 
-Bón thúc lần 1 (sau mọc 15–20 ngày): 5kg urê + 3kg kali.
+17.2. Bón phân theo nhu cầu thực tế
 
-Bón thúc lần 2 (trước ra hoa, sau trồng 35–40 ngày): 5kg urê + 5kg kali.
+Lợi ích:
+- Tránh lãng phí.
+- Giảm sâu bệnh do thừa đạm.
+- Tăng hiệu quả đồng vốn.
 
-Có thể phun thêm phân bón lá chứa vi lượng để tăng năng suất củ.
+17.3. Quản lý nước tiết kiệm
 
-Vun gốc:
+Lợi ích:
+- Giảm công bơm tưới.
+- Hạn chế thất thoát dinh dưỡng.
+- Cải thiện bộ rễ trong nhiều điều kiện.
 
-Sau khi cây cao 15–20cm, vun đất vào gốc để che củ non.
+17.4. Áp dụng IPM
 
-Vun lần 2 khi cây 25–30cm, kết hợp bón phân.
+IPM là quản lý dịch hại tổng hợp, gồm:
+- Dùng giống khỏe.
+- Bón phân cân đối.
+- Bảo vệ thiên địch.
+- Thăm đồng thường xuyên.
+- Chỉ dùng thuốc khi thật cần thiết.
 
-5. Sâu bệnh hại
+17.5. Cơ giới hóa
 
-Sâu hại:
+Cơ giới hóa trong làm đất, gieo sạ, phun xịt, thu hoạch giúp:
+- Giảm chi phí lao động.
+- Rút ngắn thời gian.
+- Đồng đều thao tác kỹ thuật hơn.
 
-Sâu khoang, sâu xám: cắn phá thân và lá. → Bắt thủ công, dùng BT, Trichogramma.
+18. Thu hoạch, phơi sấy và bảo quản
 
-Rệp: chích hút nhựa, truyền bệnh virus. → Dùng dầu khoáng, bẫy dính vàng.
+18.1. Xác định thời điểm thu hoạch
 
-Bệnh hại:
+Không nên thu hoạch quá sớm vì:
+- Hạt chưa chắc hoàn toàn.
+- Tỷ lệ gạo nguyên thấp.
+- Chất lượng giảm.
 
-Mốc sương: vết nâu đen trên lá, lan nhanh trong thời tiết ẩm. → Phun thuốc gốc đồng, Ridomil, Mancozeb.
+Không nên thu quá muộn vì:
+- Dễ rụng hạt.
+- Dễ đổ ngã.
+- Dễ bị mưa làm giảm chất lượng.
 
-Héo xanh vi khuẩn: cây héo đột ngột, cắt thân có dịch nhầy trắng. → Luân canh, xử lý đất bằng vôi, dùng giống sạch bệnh.
+Dấu hiệu thường dùng:
+- Ruộng chín vàng khá đồng đều.
+- Hạt ở phần lớn số bông đã chắc và chuyển màu đặc trưng.
 
-Thối nhũn củ: do vi khuẩn hoặc nấm, nhất là khi đất úng. → Thoát nước tốt, thu hoạch đúng lúc.
+18.2. Thu hoạch
 
-Virus xoăn lá, khảm: làm cây còi cọc, củ nhỏ. → Dùng giống sạch bệnh, tiêu hủy cây bệnh.
+Yêu cầu:
+- Thu đúng độ chín.
+- Hạn chế lẫn tạp.
+- Hạn chế rơi rụng.
+- Không để lúa cắt xong nằm ngoài đồng quá lâu gặp mưa hoặc ẩm đêm.
 
-6. Thu hoạch và bảo quản
+18.3. Phơi sấy
 
-Thời gian:
+Nguyên tắc:
+- Làm khô nhanh nhưng không quá gắt gây nứt hạt.
+- Đảo đều khi phơi.
+- Nếu sấy, cần kiểm soát nhiệt độ phù hợp.
 
-Sau 90–100 ngày trồng, khi 2/3 lá đã vàng úa, vỏ củ cứng.
+18.4. Bảo quản
 
-Cách thu hoạch:
+Kho bảo quản cần:
+- Khô ráo.
+- Thoáng mát.
+- Kê cao.
+- Tránh chuột, côn trùng và nước mưa.
 
-Dùng cuốc hoặc máy nhổ, tránh làm dập củ.
+Lúa giống bảo quản còn đòi hỏi:
+- Độ ẩm thấp phù hợp.
+- Không để lẫn tạp.
+- Không để gần hóa chất.
 
-Nhặt hết củ, để nơi khô thoáng cho ráo đất.
+19. Một số tình huống thực tế thường gặp
 
-Bảo quản:
+19.1. Lúa mới sạ bị mất khoảng
 
-Bảo quản ở kho mát, nhiệt độ 4–10°C, độ ẩm 85–90%.
+Nguyên nhân có thể:
+- Ngập nước sớm.
+- Hạt giống kém.
+- Ốc bươu vàng.
+- Chim, chuột.
+- Đất quá chua hoặc ngộ độc.
 
-Tránh ánh sáng trực tiếp (vì sẽ làm vỏ củ xanh, sinh độc tố solanin).
+Hướng xử lý:
+- Xác định đúng nguyên nhân trước.
+- Dặm tỉa sớm nếu cần.
+- Điều chỉnh nước và bảo vệ cây non.
 
-Có thể dùng kho lạnh để bảo quản 3–4 tháng.
-------------------------------------------------------------------------
+19.2. Lúa vàng lá sau sạ
 
-Cây Cà chua (Tomato)
-1. Điều kiện khí hậu và đất đai
+Nguyên nhân có thể:
+- Thiếu dinh dưỡng.
+- Nghẹt rễ.
+- Ngộ độc hữu cơ.
+- Phèn.
+- Sâu bệnh ở rễ hoặc gốc.
 
-Khí hậu:
+Hướng xử lý:
+- Không vội bón đạm khi chưa xác định rõ.
+- Kiểm tra rễ, mùi bùn, lịch sử rơm rạ và nước ruộng.
 
-Cà chua ưa khí hậu mát, nhiệt độ thích hợp 20–28°C.
+19.3. Lúa tốt lá nhưng ít bông
 
-Nhiệt độ < 15°C hoặc > 35°C làm hoa khó thụ phấn, tỷ lệ đậu quả thấp.
+Nguyên nhân có thể:
+- Sạ quá dày.
+- Thừa đạm.
+- Đẻ nhánh kéo dài, nhiều nhánh vô hiệu.
+- Bón đón đòng không phù hợp.
 
-Cần nhiều ánh sáng, tối thiểu 6–8 giờ/ngày.
+Hướng xử lý cho vụ sau:
+- Giảm giống.
+- Cân đối phân.
+- Quản lý đẻ nhánh tập trung hơn.
 
-Đất:
+19.4. Lúa trổ nhưng lép nhiều
 
-Đất giàu mùn, tơi xốp, thoát nước tốt.
+Nguyên nhân có thể:
+- Thiếu nước giai đoạn trổ.
+- Thời tiết bất lợi.
+- Đạo ôn cổ bông.
+- Lem lép hạt.
+- Dinh dưỡng mất cân đối.
 
-Đất thịt nhẹ, đất phù sa là tốt nhất.
+Hướng xử lý:
+- Kiểm tra cổ bông, hạt, lịch phân và điều kiện thời tiết.
+- Rút kinh nghiệm cho thời vụ tiếp theo.
 
-pH thích hợp: 6,0–6,5.
+19.5. Ruộng dễ đổ ngã
 
-Không trồng trên đất dễ ngập úng, đất nhiễm bệnh nặng.
+Nguyên nhân:
+- Thừa đạm.
+- Thiếu kali hoặc silic.
+- Gieo quá dày.
+- Giống cao cây.
+- Gặp mưa gió lúc gần chín.
 
-2. Chọn giống
+Biện pháp:
+- Điều chỉnh mật độ.
+- Tăng cân đối kali.
+- Không bón đạm muộn.
 
-Giống phổ biến:
+20. Gợi ý quy trình canh tác lúa tham khảo theo từng vụ
 
-Cà chua bi, cà chua lai F1 (VL200, Anna, Savior, FMX…), cà chua chịu nhiệt.
+20.1. Trước khi xuống giống
 
-Tiêu chuẩn giống:
+- Khảo sát đất, nước, lịch thời vụ và áp lực sâu bệnh vụ trước.
+- Chọn giống phù hợp.
+- Chuẩn bị bờ bao, cống nước.
+- Làm đất kỹ, bằng phẳng.
+- Xử lý rơm rạ và cải tạo đất nếu cần.
 
-Hạt chắc, sáng, tỷ lệ nảy mầm > 85%.
+20.2. Giai đoạn gieo cấy đến 15 ngày
 
-Cây giống 25–30 ngày tuổi, cao 15–20cm, có 5–6 lá thật, thân cứng, không sâu bệnh.
+- Gieo với mật độ hợp lý.
+- Giữ ẩm vừa đủ.
+- Theo dõi ốc bươu vàng, chuột, cỏ dại và cây con chết chòm.
+- Bón lót hoặc thúc sớm theo tình trạng ruộng.
 
-3. Gieo trồng
+20.3. Giai đoạn 15-35 ngày
 
-Gieo hạt:
+- Quản lý đẻ nhánh.
+- Bón thúc đúng lúc.
+- Làm cỏ hoặc xử lý cỏ sớm.
+- Theo dõi rầy, sâu cuốn lá, đạo ôn lá.
 
-Ngâm hạt trong nước ấm 50°C (2 sôi + 3 lạnh) trong 2–3 giờ.
+20.4. Giai đoạn 35-55 ngày
 
-Ủ hạt trong khăn ẩm 1–2 ngày cho nứt nanh.
+- Theo dõi sinh trưởng thân lá và số nhánh hữu hiệu.
+- Bón đón đòng cân đối.
+- Giữ nước ổn định.
+- Kiểm tra sâu đục thân, bệnh khô vằn, đạo ôn và bạc lá.
 
-Gieo vào khay bầu (đất + phân chuồng hoai + trấu hun).
+20.5. Giai đoạn trổ đến chín
 
-Trồng ra ruộng:
+- Không để ruộng khô.
+- Theo dõi bệnh cổ bông, lem lép hạt và rầy cuối vụ.
+- Rút nước trước thu hoạch vào thời điểm phù hợp.
 
-Sau 25–30 ngày, cây con khỏe mạnh được đem trồng.
+20.6. Sau thu hoạch
 
-Khoảng cách: 70 x 50cm (mật độ 20.000–25.000 cây/ha).
+- Thu gom, xử lý tàn dư hợp lý.
+- Vệ sinh bờ ruộng, kênh mương.
+- Đánh giá năng suất, chi phí, sâu bệnh, hiệu quả giống để rút kinh nghiệm cho vụ sau.
 
-Trồng vào chiều mát, tưới đẫm sau khi trồng.
+Kết luận
 
-4. Chăm sóc
+Canh tác lúa hiệu quả không phụ thuộc vào một biện pháp riêng lẻ mà là sự phối hợp đồng bộ của nhiều yếu tố: chọn giống đúng, gieo cấy đúng thời vụ, làm đất kỹ, bón phân cân đối, quản lý nước khoa học và phòng trừ sâu bệnh sớm. Ruộng lúa khỏe là ruộng có mật độ hợp lý, bộ rễ tốt, lá đứng, ít sâu bệnh và được theo dõi thường xuyên. Người trồng lúa cần ưu tiên phòng ngừa, quan sát đồng ruộng liên tục và điều chỉnh kỹ thuật theo điều kiện thực tế của từng vùng để đạt năng suất cao, chất lượng tốt và lợi nhuận bền vững.
 
-Tưới nước:
+Phụ lục: Những nguyên tắc cốt lõi cần nhớ khi trồng lúa
 
-Giữ ẩm thường xuyên, nhất là giai đoạn ra hoa – kết trái.
-
-Tránh tưới quá nhiều gây úng, bệnh rễ.
-
-Làm giàn:
-
-Khi cây cao 30–40cm cần cắm cọc hoặc làm giàn chữ A để giữ cây.
-
-Tỉa nhánh, tạo tán:
-
-Tỉa bỏ chồi nách mọc giữa thân và lá để tập trung nuôi quả.
-
-Giữ lại 1–2 thân chính khỏe mạnh.
-
-Bón phân (cho 1.000m²):
-
-Bón lót: 20–25kg phân chuồng hoai + 5kg vôi + 3kg lân.
-
-Bón thúc:
-
-Lần 1 (10–15 ngày sau trồng): 2kg urê + 2kg KCl.
-
-Lần 2 (trước ra hoa): 2kg urê + 3kg NPK (16-16-8).
-
-Lần 3 (sau đậu quả): 2kg KCl + 3kg NPK.
-
-Có thể phun phân bón lá chứa vi lượng Ca, Bo để chống nứt quả, rụng hoa.
-
-5. Sâu bệnh hại
-
-Sâu hại:
-
-Sâu xanh, sâu khoang: ăn lá, hoa, quả non. → Dùng bẫy đèn, BT, bắt thủ công.
-
-Rầy, bọ phấn: chích hút, truyền virus xoăn lá. → Dùng bẫy dính vàng, dầu khoáng.
-
-Bệnh hại:
-
-Mốc sương: vết nâu đen trên lá, thời tiết ẩm dễ bùng phát. → Phun thuốc gốc đồng, Mancozeb.
-
-Héo rũ vi khuẩn: cây héo đột ngột, thân có mủ nhầy. → Luân canh, xử lý đất bằng vôi, dùng giống kháng.
-
-Virus xoăn lá, khảm: lá xoăn, cây còi cọc. → Nhổ bỏ cây bệnh, phòng rầy môi giới.
-
-Thán thư: làm quả thối, vết đen lõm sâu. → Bao quả, phun thuốc nấm sinh học.
-
-6. Ra hoa và đậu quả
-
-Cà chua tự thụ phấn, nhưng nếu thời tiết ẩm hoặc ít gió, tỷ lệ đậu quả thấp.
-
-Có thể rung nhẹ giàn cây hoặc dùng ong, quạt gió để tăng thụ phấn.
-
-Bổ sung Bo và Ca giúp hoa bền, giảm rụng.
-
-7. Thu hoạch và bảo quản
-
-Thời gian:
-
-Sau 60–70 ngày trồng bắt đầu thu lứa đầu tiên.
-
-Thời gian thu kéo dài 1–2 tháng.
-
-Kỹ thuật thu hái:
-
-Hái quả chín đỏ hoặc 80% tùy mục đích tiêu thụ.
-
-Dùng kéo cắt cả cuống để quả không bị dập.
-
-Bảo quản:
-
-Nhiệt độ 12–15°C, độ ẩm 85–90% giữ được 7–10 ngày.
-
-Để quả xanh hồng có thể chín dần trong quá trình vận chuyển.
+- Xuống giống đúng lịch thời vụ và đồng loạt trong khu vực.
+- Chọn giống phù hợp với đất, nước, mùa vụ và đầu ra.
+- Không sạ quá dày.
+- Không bón thừa đạm.
+- Giữ ruộng thông thoáng, mặt ruộng bằng phẳng.
+- Thăm đồng thường xuyên.
+- Phát hiện sớm sâu bệnh để xử lý đúng lúc.
+- Ưu tiên phòng bệnh hơn chữa bệnh.
+- Thu hoạch đúng độ chín.
+- Ghi chép chi phí, sâu bệnh và năng suất sau mỗi vụ để cải tiến quy trình canh tác.
